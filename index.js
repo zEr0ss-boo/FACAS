@@ -1,3 +1,5 @@
+require('dotenv').config();
+
 const express = require('express');
 const path = require('path');
 const mysql = require('mysql2');
@@ -19,10 +21,15 @@ let db = null;
 
 if (USAR_BANCO) {
     db = mysql.createConnection({
-        host: '127.0.0.1',
-        user: 'root',
-        password: '@20261009MYsql', //ifsp
-        database: 'facas_db'
+    host: process.env.DB_HOST,
+    user: process.env.DB_USER,
+    password: process.env.DB_PASS,
+    database: process.env.DB_NAME
+    //db = mysql.createConnection({
+        //host: '127.0.0.1',
+        //user: 'root',
+        //password: '@20261009MYsql', //ifsp
+        //database: 'facas_db'
     });
 
     db.connect((erro) => {
