@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FACAS - Catálogo Oficial de Anomalias</title>
+    <link rel="stylesheet" href="areafunstyle.css">
+    <link rel="icon" type="image/x-icon" href="gif4.gif">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        .catalogo-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 18px; width: 100%; margin-top: 15px; }
+        .card-anomalia { background: rgba(13, 21, 29, 0.85); border: 1px solid rgba(139, 30, 36, 0.55); border-radius: 8px; overflow: hidden; text-align: left; }
+        .card-anomalia img { width: 100%; height: 170px; object-fit: cover; background: #0b1117; }
+        .card-corpo { padding: 14px; }
+        .tag-classe { display: inline-block; background: #8b1e24; color: #fff; font-family: "Silkscreen", cursive; font-size: 10px; padding: 3px 8px; border-radius: 4px; margin-bottom: 8px; }
+    </style>
+</head>
+<body>
+    <main class="glass-wrapper" style="flex-direction: column;">
+        <section class="janela-perfil" style="width: 100%;">
+            <header class="window-header-mini">
+                <div class="header-left">
+                    <span>⚠️ Arquivo_Anomalias_Catalogadas.db</span>
+                </div>
+                <div class="window-controls">
+                    <button class="btn-min">_</button>
+                    <button class="btn-max">▢</button>
+                    <button class="btn-close" onclick="window.location.href='index.html'">X</button>
+                </div>
+            </header>
+
+            <div class="perfil-container" style="text-align: left;">
+                <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
+                    <div>
+                        <h2>Arquivo Oficial de Anomalias</h2>
+                        <p style="font-size: 13px; color: #94a3b8; margin-top: 4px;">Entidades verificadas e catalogadas pela equipe técnica da FACAS.</p>
+                    </div>
+                    <div style="display: flex; gap: 8px;">
+                        <a href="index.html" class="nav-item" style="margin: 0;">🏠 Início</a>
+                        <a href="index.html" id="btn-voltar-perfil" class="nav-item" style="margin: 0;">← Voltar ao Perfil</a>
+                    </div>
+                </div>
+
+                <div id="grid-anomalias" class="catalogo-grid">
+                    <p>Carregando registros...</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="catalog.js"></script>
+</body>
+</html>

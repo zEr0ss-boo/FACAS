@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FACAS - Classes de Contenção</title>
+    <link rel="stylesheet" href="areafunstyle.css">
+    <link rel="icon" type="image/x-icon" href="gif4.gif">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <main class="glass-wrapper" style="flex-direction: column;">
+        <section class="janela-perfil" style="width: 100%;">
+            <header class="window-header-mini">
+                <div class="header-left">
+                    <span>🛡️ Protocolo_Classes_Contensao.sys</span>
+                </div>
+                <div class="window-controls">
+                    <button class="btn-min">_</button>
+                    <button class="btn-max">▢</button>
+                    <button class="btn-close" onclick="window.location.href='index.html'">X</button>
+                </div>
+            </header>
+
+            <div class="perfil-container" style="text-align: left;">
+                <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; margin-bottom: 18px;">
+                    <div>
+                        <h2>Classes de Contenção</h2>
+                        <p style="font-size: 13px; color: #94a3b8; margin-top: 4px;">Classificação oficial de risco e diretrizes de isolamento de anomalias.</p>
+                    </div>
+                        <div style="display: flex; gap: 8px;">
+                            <a href="index.html" class="nav-item" style="margin: 0;">🏠 Início</a>
+                            <a href="index.html" id="btn-voltar-perfil" class="nav-item" style="margin: 0;">← Voltar ao Perfil</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="grid-classes" class="grid-catalogo-interno">
+                    <p>Carregando classes...</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="classes.js"></script>
+</body>
+</html>

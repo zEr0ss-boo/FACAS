@@ -1,0 +1,160 @@
+body {
+  background: url('wallpaperaaaaa.jpg') no-repeat center center fixed;
+  background-size: cover;
+  background-color: white;
+  text-align: center;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    font-family: "DotGothic16", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+  justify-content: center; /* Centraliza o grupo de janelas */
+  gap: 30px; /* Espaço entre a janela de login e a principal */
+  padding-top: 50px;
+  min-height: 100vh;
+}
+
+  .glass-wrapper {
+      max-width: 700px;
+      margin: 50px auto;
+      background: rgba(0, 0, 0, 0.527);
+      backdrop-filter: blur(10px);
+      border-radius: 20px;
+      border: 1px solid rgba(253, 55, 55, 0.596);
+      padding: 20px; /* Dá um respiro interno para as janelas não colarem na borda */
+      gap: 20px;     /* Cria o espaço entre o menu e o perfil */
+    }
+
+    button {
+      width: 150px;
+      height: 50px;
+      border: 1px solid rgba(12, 12, 12, 0.3);
+      border-radius: 3px;
+      background: linear-gradient(to bottom, rgba(185, 34, 34, 0.514), rgba(83, 29, 32, 0.445));
+      color: white;
+      font-size: 15px;
+      cursor: pointer;
+      display: center;
+      align-items: center;
+      justify-content: center;
+      transition: 0.2s;
+    }
+
+.barra-navegacao-inferior {
+    margin-top: 20px;
+    padding-top: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+.label-nav {
+    font-size: 0.85rem;
+    color: #8b9bb4;
+    letter-spacing: 1px;
+}
+
+.grupo-botoes-nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+}
+
+.btn-nav {
+ display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #e2e8f0;
+    text-decoration: none;
+    font-size: 11px;
+    padding: 10px 12px;
+    margin: 6px 0;
+    border-radius: 7px;
+    transition: all 0.25s ease;
+    border: 1px solid transparent;
+}
+
+.btn-nav:hover {
+    background: linear-gradient(to bottom, rgba(139, 30, 36, 0.45) 0%, rgba(24, 38, 52, 0.7) 100%);
+    border: 1px solid rgba(248, 113, 113, 0.6);
+    box-shadow: 0 0 10px rgba(139, 30, 36, 0.45), inset 0 1px 2px rgba(255, 255, 255, 0.25);
+    color: #fff;
+    transform: translateX(4px);
+}
+
+button:hover {
+    background-color: #3a1c1c;
+    color: #ffffff;
+    transform: translateY(-2px);
+    box-shadow: 0 0 15px rgba(12, 8, 8, 0.6);
+}
+
+.cadastro-container {
+     background: rgba(20, 32, 44, 0.65);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(148, 163, 184, 0.25);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.45);
+      gap: 20px;
+      margin-top: 20px;     /* Cria o espaço entre o menu e o perfil */
+}
+
+.menu{
+  padding-top: 20px;
+
+}
+
+.window-header-mini {
+    height: 26px;
+    background: linear-gradient(to bottom, #7a181e 0%, #131d27 100%);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 8px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.header-left span {
+    color: white;
+    font-family: "Silkscreen", cursive;
+    font-size: 10px;
+    text-shadow: 1px 1px 1px rgba(0, 0, 0, 0.4);
+}
+
+.window-controls {
+    display: flex;
+    gap: 4px;
+}
+
+.window-controls button {
+    width: 24px;
+    height: 17px;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 3px;
+    background: linear-gradient(to bottom, rgba(255, 255, 255, 0.2), rgba(0, 0, 0, 0.15));
+    color: white;
+    font-size: 9px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.2s;
+}
+
+.btn-close:hover {
+    background: #e81123 !important;
+    border-color: #e81123;
+}
+
+.btn-min:hover, .btn-max:hover {
+    background: rgba(255, 255, 255, 0.2);
+}

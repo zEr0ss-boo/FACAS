@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FACAS - Arquivo de Relatos (Restrito)</title>
+    <link rel="stylesheet" href="areafunstyle.css">
+    <link rel="icon" type="image/x-icon" href="gif4.gif">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        .filtros-bar { display: flex; gap: 8px; margin: 15px 0; flex-wrap: wrap; }
+        .btn-filtro { background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(255, 255, 255, 0.2); color: #cbd5e1; font-family: "Silkscreen", cursive; font-size: 10px; padding: 7px 12px; border-radius: 5px; cursor: pointer; transition: 0.2s; }
+        .btn-filtro:hover, .btn-filtro.ativo { background: #8b1e24; border-color: #f87171; color: white; }
+        .card-relato { background: rgba(13, 21, 29, 0.85); border: 1px solid rgba(255, 255, 255, 0.14); border-radius: 8px; overflow: hidden; display: flex; flex-direction: column; }
+        .card-relato img { width: 100%; height: 150px; object-fit: cover; background: #0b1117; }
+        .card-relato-corpo { padding: 12px; flex: 1; display: flex; flex-direction: column; justify-content: space-between; }
+        .status-aprovado { display: inline-block; background: rgba(74, 222, 128, 0.15); border: 1px solid #4ade80; color: #4ade80; font-family: "Silkscreen", cursive; font-size: 9px; padding: 3px 7px; border-radius: 4px; margin-bottom: 6px; }
+        .status-pendente { display: inline-block; background: rgba(234, 179, 8, 0.2); border: 1px solid #eab308; color: #fde047; font-family: "Silkscreen", cursive; font-size: 9px; padding: 3px 7px; border-radius: 4px; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+    <main class="glass-wrapper" style="flex-direction: column;">
+        <section class="janela-perfil" style="width: 100%;">
+            <header class="window-header-mini">
+                <div class="header-left">
+                    <span>📂 Triagem_Relatos_Civis.db [NÍVEL FUNCIONÁRIO]</span>
+                </div>
+                <div class="window-controls">
+                    <button class="btn-min">_</button>
+                    <button class="btn-max">▢</button>
+                    <button class="btn-close" onclick="window.location.href='areafuncionario.html'">X</button>
+                </div>
+            </header>
+
+            <div id="conteudo-relatos" class="perfil-container" style="text-align: left;">
+                <p>Verificando credenciais de acesso...</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="relatos.js"></script>
+</body>
+</html>

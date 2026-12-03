@@ -1,0 +1,173 @@
+* {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+                background: url('wallpaperaaaaa.jpg') no-repeat center center fixed;
+                background-size: cover;
+                background-color: #0b1117;
+                font-family: sans-serif;
+                color: #e6edf3;
+                margin: 0;
+                padding: 20px;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        h1,h2,h3,h4,h5,h6,span {
+            margin-bottom: 10px;
+            font-family: "DotGothic16", sans-serif;
+        }
+        a,p,strong,li {
+            margin-bottom: 10px;
+            font-family: "Silkscreen", sans-serif;
+        }
+
+        .janela-terminal {
+            width: 100%;
+    max-width: 1120px;
+    margin: 40px auto;
+    background: rgba(13, 21, 29, 0.78);
+    backdrop-filter: blur(12px);
+    border-radius: 18px;
+    border: 1px solid rgba(139, 30, 36, 0.45);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.65);
+    padding: 20px;
+    gap: 20px;
+            overflow: hidden;
+            
+        }
+
+        .barra-titulo {
+    height: 26px;
+    background: linear-gradient(to bottom, #7a181e 0%, #131d27 100%);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 8px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+        }
+
+        .controles-janela {
+            display: flex;
+            gap: 6px;
+        }
+
+        .controles-janela button {
+                width: 24px;
+    height: 17px;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 3px;
+    background: linear-gradient(to bottom, rgba(255, 255, 255, 0.2), rgba(0, 0, 0, 0.15));
+    color: white;
+    font-size: 9px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.2s;
+        }
+
+        .conteudo-janela {
+            padding: 32px;
+            
+        }
+
+        .cabecalho-pagina {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-bottom: 28px;
+            
+        }
+
+        .cabecalho-pagina h1 {
+            font-size: 1.8rem;
+            color: #ffffff;
+            letter-spacing: 2px;
+            margin-bottom: 8px;
+        }
+
+        .cabecalho-pagina p {
+            color: #94a3b8;
+            font-size: 0.95rem;
+        }
+
+        .btn-voltar {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #e2e8f0;
+    text-decoration: none;
+    font-size: 11px;
+    padding: 10px 12px;
+    margin: 6px 0;
+    border-radius: 7px;
+    transition: all 0.25s ease;
+    border: 1px solid transparent;
+        }
+
+        .btn-voltar:hover {
+    background: linear-gradient(to bottom, rgba(139, 30, 36, 0.45) 0%, rgba(24, 38, 52, 0.7) 100%);
+    border: 1px solid rgba(248, 113, 113, 0.6);
+    box-shadow: 0 0 10px rgba(139, 30, 36, 0.45), inset 0 1px 2px rgba(255, 255, 255, 0.25);
+    color: #fff;
+    transform: translateX(4px);
+        }
+
+        .grid-sobre {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 20px;
+            margin-bottom: 25px;
+        }
+
+        .card-info {
+            background-color: #111822;
+            border-top: 3px solid #c93b3b;
+            padding: 20px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(148, 163, 184, 0.25);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.45);
+        }
+
+        .tag-setor {
+            display: inline-block;
+            border: 1px solid #eb3f3f;
+            color: #97031b;
+            font-size: 0.75rem;
+            padding: 3px 8px;
+            border-radius: 4px;
+            margin-bottom: 12px;
+            font-weight: bold;
+        }
+
+        .card-info h2 {
+            font-size: 1.15rem;
+            margin-bottom: 10px;
+            color: #ffffff;
+        }
+
+        .card-info p {
+            color: #cbd5e1;
+            font-size: 0.9rem;
+            line-height: 1.5;
+        }
+
+        .aviso-protocolo {
+            background-color: rgba(201, 59, 59, 0.12);
+            border: 1px solid #c93b3b;
+            border-radius: 6px;
+            padding: 16px;
+            font-size: 0.88rem;
+            color: #fca5a5;
+            line-height: 1.5;
+        }

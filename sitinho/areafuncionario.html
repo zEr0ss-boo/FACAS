@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FACAS - Terminal do Funcionário</title>
+    <link rel="stylesheet" href="areafunstyle.css">
+    <link rel="icon" type="image/x-icon" href="gif4.gif">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <main class="glass-wrapper">
+
+        <!-- COLUNA 1: ITENS PENDENTES (Aprovação para virar Anomalia) -->
+        <aside class="janela-pendentes">
+            <header class="window-header-mini">
+                <div class="header-left">
+                    <img src="gif12.gif" width="12" alt="">
+                    <span>⚠️ Itens Pendentes</span>
+                </div>
+                <div class="window-controls">
+                    <button class="btn-min">_</button>
+                    <button class="btn-close">X</button>
+                </div>
+            </header>
+
+            <div id="lista-pendentes" class="conteudo-pendentes">
+                <p class="texto-vazio">Verificando relatos...</p>
+            </div>
+        </aside>
+
+        <!-- COLUNA 2: NAVEGAÇÃO DO SISTEMA FACAS -->
+        <aside class="janela-menu">
+            <header class="window-header-mini">
+                <div class="header-left">
+                    <img src="gif11.gif" width="12" alt="">
+                    <span>Intranet FACAS</span>
+                </div>
+                <div class="window-controls">
+                    <button class="btn-min">_</button>
+                    <button class="btn-max">▢</button>
+                    <button class="btn-close">X</button>
+                </div>
+            </header>
+            <nav class="navegacao">
+                <ul>
+                    <li>
+                        <a href="#cracha" class="nav-item ativo" data-aba="cracha">
+                            <img src="orkut.png" width="15" class="menu-icon" alt="">
+                            Meu Crachá
+                        </a>
+                    </li>
+                    <li>
+                        <a href="salas.html" class="nav-item">
+                            <img src="user.png" width="15" class="menu-icon" alt="">
+                            Salas (Restrito)
+                        </a>
+                    </li>
+                    <li>
+                        <a href="funci.html" class="nav-item">
+                            <img src="orkut.png" width="15" class="menu-icon" alt="">
+                            Equipe (Restrito)
+                        </a>
+                    </li>
+                    <li>
+                        <a href="relatos.html" class="nav-item">
+                            <img src="img1.png" width="15" class="menu-icon" alt="">
+                            Relatos (Restrito)
+                        </a>
+                    </li>
+                    <hr style="border-color: rgba(255,255,255,0.1); margin: 8px 0;">
+                    <li>
+                        <a href="classes_de_contencao.html" class="nav-item">
+                            <img src="img1.png" width="15" class="menu-icon" alt="">
+                            Classes Cont.
+                        </a>
+                    </li>
+                    <li>
+                        <a href="departamentos.html" class="nav-item">
+                            <img src="internet_explorer.png" width="15" class="menu-icon" alt="">
+                            Departamentos
+                        </a>
+                    </li>
+                    <li>
+                        <a href="anomaliascatalog.html" class="nav-item">
+                            <img src="img1.png" width="15" class="menu-icon" alt="">
+                            Catálogo Oficial
+                        </a>
+                    </li>
+                    <li>
+                        <a href="index.html" class="nav-item">
+                            <img src="internet_explorer.png" width="15" class="menu-icon" alt="">
+                            Tela Inicial
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </aside>
+
+        <!-- COLUNA 3: JANELA PRINCIPAL DINÂMICA (Crachá ou Salas) -->
+        <section class="janela-perfil">
+            <header class="window-header-mini">
+                <div class="header-left">
+                    <span id="titulo-janela-principal">🪪 Credencial_Funcionario.sys</span>
+                </div>
+                <div class="window-controls">
+                    <button class="btn-min">_</button>
+                    <button class="btn-max">▢</button>
+                    <button class="btn-close" id="btn-fechar-sessao" title="Encerrar Sessão">X</button>
+                </div>
+            </header>
+
+            <div id="conteudo-perfil" class="perfil-container">
+                <p>Carregando credenciais...</p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- MODAL DE APROVAÇÃO DE RELATO -> ANOMALIA -->
+    <div id="modal-aprovacao" class="modal-overlay oculto">
+        <div class="janela-modal">
+            <header class="window-header-mini">
+                <div class="header-left">
+                    <span>📋 Catalogar Anomalia</span>
+                </div>
+                <div class="window-controls">
+                    <button id="fechar-modal" class="btn-close">X</button>
+                </div>
+            </header>
+            <form id="form-aprovar" class="modal-corpo">
+                <input type="hidden" id="aprov-idRelato">
+                <input type="hidden" id="aprov-idUsuario">
+
+                <label>Código / Nome Oficial da Anomalia:</label>
+                <input type="text" id="aprov-nome" required>
+
+                <label>Classe de Contenção:</label>
+                <select id="aprov-classe" required>
+                    <option value="">Carregando classes...</option>
+                </select>
+
+                <label>Parecer Técnico / Descrição Oficial:</label>
+                <textarea id="aprov-descricao" rows="3" required></textarea>
+
+                <button type="submit" class="btn-aprovar-final">✔ Aprovar e Enviar ao Catálogo</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="areafun.js"></script>
+</body>
+</html>

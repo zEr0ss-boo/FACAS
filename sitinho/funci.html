@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FACAS - Diretório de Funcionários (Restrito)</title>
+    <link rel="stylesheet" href="areafunstyle.css">
+    <link rel="icon" type="image/x-icon" href="gif4.gif">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        .card-funcionario {
+            background: rgba(13, 21, 29, 0.85);
+            border: 1px solid rgba(255, 255, 255, 0.14);
+            border-top: 3px solid #8b1e24;
+            border-radius: 8px;
+            padding: 14px;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+        .func-topo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .func-avatar {
+            width: 56px;
+            height: 56px;
+            border-radius: 10px;
+            object-fit: cover;
+            border: 1px solid #8b1e24;
+            background: #0b1117;
+            flex-shrink: 0;
+        }
+        .foto-cracha {
+            width: 96px;
+            height: 96px;
+            object-fit: cover;
+            display: block;
+            margin-bottom: 12px;
+    
+            
+        /* Moldura estilo terminal FACAS */
+            border: 2px solid #c93b3b;
+            border-radius: 6px;
+            padding: 3px;
+            background-color: #0f1722;
+            box-shadow: 0 0 12px rgba(201, 59, 59, 0.35), inset 0 0 6px rgba(0, 0, 0, 0.8);
+        }
+
+.foto-cracha.sem-foto {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.7rem;
+    color: #8b9bb4;
+    text-align: center;
+}
+    </style>
+</head>
+<body>
+    <main class="glass-wrapper" style="flex-direction: column;">
+        <section class="janela-perfil" style="width: 100%;">
+            <header class="window-header-mini">
+                <div class="header-left">
+                    <span>👥 Diretorio_Pessoal_FACAS.db [NÍVEL FUNCIONÁRIO]</span>
+                </div>
+                <div class="window-controls">
+                    <button class="btn-min">_</button>
+                    <button class="btn-max">▢</button>
+                    <button class="btn-close" onclick="window.location.href='areafuncionario.html'">X</button>
+                </div>
+            </header>
+                <div style="display: flex; gap: 8px;">
+                    <a href="index.html" class="nav-item" style="margin: 0;">🏠 Início</a>
+                    <a href="index.html" id="btn-voltar-perfil" class="nav-item" style="margin: 0;">← Voltar ao Perfil</a>
+                </div>
+            <div id="lista-funcionarios" class="card-funcionario" style="text-align: left;">
+                <p>Verificando credenciais de acesso...</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="funcionarios.js"></script>
+</body>
+</html>
